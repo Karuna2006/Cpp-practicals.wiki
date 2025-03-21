@@ -59,3 +59,5 @@ Practical 11
 
 
 Practical 12 
+![Screenshot (3152)](https://github.com/user-attachments/assets/4100bd0e-9b72-4bd0-9562-82a25fa5ffc9)
+![Screenshot (3153)](https://github.com/user-attachments/assets/a13804cb-a964-47a2-8e0a-e203cdce11ca)
