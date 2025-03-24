@@ -25,6 +25,7 @@ output
 
 
 Practical 5
+Output
 ![Screenshot (3142)](https://github.com/user-attachments/assets/2bda92db-b1df-4a2b-8082-36066ed1cb19)
 
 
